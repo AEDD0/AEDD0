@@ -15,6 +15,6 @@
 
  </p> 
  
- <${\color{#812929}{\textsf{about}}$>
+ <{\color{#812929}{\textsf{about}}>
 
 
