@@ -15,6 +15,6 @@
 
  </p> 
  
-  <\color<#812929> <about>
+  Personal information.<about>
 
 
