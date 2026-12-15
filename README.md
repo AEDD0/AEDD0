@@ -12,6 +12,6 @@
 
  <a href="https://ibb.co/rRJ5JBhh"><img src="https://i.ibb.co/wF1p1nqq/Untitled156-20261127154735.png" alt="Untitled156-20261127154735" border="0">
 
- <p align=center> DNI(uf) fandoms <details> <p align=center> The Coffin of Andy and Leyley, The Amazing Digital Circus, Poppy Playtime, Your Boyfriend. INTERACT WITH CAUTION: Project Moon fans. <summary>
+ <p align=center> DNI(uf) fandoms <details> The Coffin of Andy and Leyley, The Amazing Digital Circus, Poppy Playtime, Your Boyfriend. INTERACT WITH CAUTION: Project Moon fans. <summary>
 
  
